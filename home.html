@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Home - Discover Chaozhou</title>
+  <link href="css/index.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+  <a href="index.html" class="back-btn">&larr; Welcome</a>
+  <header>
+    <p class="site-logo">Discover Chaozhou</p>
+    <nav>
+      <ul>
+        <li><a href="home.html" id="aa">Home</a></li>
+        <li><a href="overview.html">Overview</a></li>
+        <li><a href="attractions.html">Attractions</a></li>
+        <li><a href="food.html">Food</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <div class="carousel">
+      <div class="carousel-inner" id="carouselInner">
+        <div class="carousel-item active">
+          <img src="images/b1.jpg" alt="Chaozhou" />
+          <div class="carousel-caption">
+            <h2>Ancient City of Chaozhou</h2>
+            <p>A living museum of Lingnan culture</p>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img src="images/b2.jpg" alt="Chaozhou" />
+          <div class="carousel-caption">
+            <h2>The Han River</h2>
+            <p>Cradle of Chaozhou civilization</p>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img src="images/b3.jpg" alt="Chaozhou" />
+          <div class="carousel-caption">
+            <h2>Tea Capital of China</h2>
+            <p>Home of the finest Gongfu Tea</p>
+          </div>
+        </div>
+      </div>
+      <button class="carousel-btn prev" onclick="moveCarousel(-1)">&#10094;</button>
+      <button class="carousel-btn next" onclick="moveCarousel(1)">&#10095;</button>
+      <div class="carousel-dots" id="carouselDots">
+        <span class="dot active" onclick="goToSlide(0)"></span>
+        <span class="dot" onclick="goToSlide(1)"></span>
+        <span class="dot" onclick="goToSlide(2)"></span>
+      </div>
+    </div>
+    <div class="home-features">
+      <div class="feat-card">
+        <div class="feat-icon-bar"></div>
+        <h3>Ancient Heritage</h3>
+        <p>Over 1,600 years of history as a cultural capital of southern China</p>
+      </div>
+      <div class="feat-card">
+        <div class="feat-icon-bar"></div>
+        <h3>Gongfu Tea</h3>
+        <p>Birthplace of the meticulous Gongfu tea ceremony tradition</p>
+      </div>
+      <div class="feat-card">
+        <div class="feat-icon-bar"></div>
+        <h3>UNESCO Cuisine</h3>
+        <p>Recognized globally for its refined and delicate flavors</p>
+      </div>
+      <div class="feat-card">
+        <div class="feat-icon-bar"></div>
+        <h3>Ceramic Capital</h3>
+        <p>World-renowned porcelain and fine ceramic craftsmanship</p>
+      </div>
+    </div>
+    <div class="home-intro">
+      <h1>Welcome to Chaozhou</h1>
+      <p>Chaozhou, located in the eastern part of Guangdong Province along the banks of the Han River, is one of China's most celebrated historical and cultural cities. With a history spanning over 1,600 years, this ancient city has preserved an extraordinary cultural legacy, from its distinctive dialect and opera traditions to its world-renowned ceramics and cuisine.</p>
+    </div>
+    <div class="home-tabs">
+      <h1>Quick Guide</h1>
+      <div class="tabs">
+        <div class="tab-header">
+          <button class="tab-btn active" onclick="switchTab(0)">Highlights</button>
+          <button class="tab-btn" onclick="switchTab(1)">Culture</button>
+          <button class="tab-btn" onclick="switchTab(2)">Travel Tips</button>
+        </div>
+        <div class="tab-content active">
+          <h3>Top Highlights</h3>
+          <p><strong>Ancient City Wall</strong> &mdash; Walk along centuries-old fortifications that have guarded the city since the Song Dynasty.</p>
+          <p><strong>Guangji Bridge</strong> &mdash; China's first open-and-close pontoon bridge, an engineering marvel of the 12th century.</p>
+          <p><strong>Kaiyuan Temple</strong> &mdash; A magnificent Buddhist temple with over 1,300 years of history.</p>
+        </div>
+        <div class="tab-content">
+          <h3>Cultural Treasures</h3>
+          <p><strong>Gongfu Tea Ceremony</strong> &mdash; Chaozhou is the birthplace of the Gongfu tea tradition, an integral part of daily life.</p>
+          <p><strong>Chaozhou Woodcarving</strong> &mdash; Intricate woodcarvings adorn temples, ancestral halls, and residences throughout the city.</p>
+          <p><strong>Chaozhou Embroidery</strong> &mdash; Fine needlework known for vivid colors and elaborate patterns, a national intangible heritage.</p>
+        </div>
+        <div class="tab-content">
+          <h3>Travel Tips</h3>
+          <p><strong>Best Time to Visit</strong> &mdash; Spring and Autumn offer pleasant weather and fewer crowds.</p>
+          <p><strong>Getting There</strong> &mdash; High-speed rail from Guangzhou takes approximately 2.5 hours.</p>
+          <p><strong>Local Tips</strong> &mdash; Catch a live Chaozhou opera, visit Paifang Street, and experience an authentic Gongfu tea ceremony.</p>
+        </div>
+      </div>
+    </div>
+    <div class="home-gallery">
+      <div class="hg-item"><img src="images/t1.jpg" alt="Guangji Bridge" /><span>Guangji Bridge</span></div>
+      <div class="hg-item"><img src="images/t2.jpg" alt="Kaiyuan Temple" /><span>Kaiyuan Temple</span></div>
+      <div class="hg-item"><img src="images/t3.jpg" alt="Paifang Street" /><span>Paifang Street</span></div>
+      <div class="hg-item"><img src="images/t5.jpg" alt="Han Yu Temple" /><span>Han Yu Temple</span></div>
+      <div class="hg-item"><img src="images/t6.jpg" alt="Beef Hot Pot" /><span>Beef Hot Pot</span></div>
+      <div class="hg-item"><img src="images/d4.jpg" alt="Gongfu Tea" /><span>Gongfu Tea</span></div>
+    </div>
+  </main>
+  <footer>
+    <p>i25033023@student.newinti.edu.my</p>
+  </footer>
+  <script>
+    var currentSlide = 0;
+    var totalSlides = 3;
+    function moveCarousel(dir) {
+      currentSlide = (currentSlide + dir + totalSlides) % totalSlides;
+      updateCarousel();
+    }
+    function goToSlide(n) {
+      currentSlide = n;
+      updateCarousel();
+    }
+    function updateCarousel() {
+      var items = document.querySelectorAll('.carousel-item');
+      var dots = document.querySelectorAll('.dot');
+      for (var i = 0; i < items.length; i++) {
+        items[i].classList.remove('active');
+        dots[i].classList.remove('active');
+      }
+      items[currentSlide].classList.add('active');
+      dots[currentSlide].classList.add('active');
+    }
+    setInterval(function() { moveCarousel(1); }, 4000);
+    function switchTab(n) {
+      var btns = document.querySelectorAll('.tab-btn');
+      var contents = document.querySelectorAll('.tab-content');
+      for (var i = 0; i < btns.length; i++) {
+        btns[i].classList.remove('active');
+        contents[i].classList.remove('active');
+      }
+      btns[n].classList.add('active');
+      contents[n].classList.add('active');
+    }
+  </script>
+</body>
+</html>
